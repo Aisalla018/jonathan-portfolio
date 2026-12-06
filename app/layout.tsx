@@ -1,5 +1,5 @@
 // src/app/layout.tsx
-import Cursor from "./components/Cursor";
+import cursor from "./components/cursor";
 import type { Metadata } from "next";
 import { Oswald, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
