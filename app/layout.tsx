@@ -1,5 +1,5 @@
 // src/app/layout.tsx
-import cursor from "./components/cursor";
+import Cursor from "./components/cursor";
 import type { Metadata } from "next";
 import { Oswald, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
@@ -28,9 +28,9 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${oswald.variable} ${mono.variable}`}>
       <body className="font-display">
-  {children}
-  <Cursor />
-</body>
+        {children}
+        <Cursor />
+      </body>
     </html>
   );
 }
